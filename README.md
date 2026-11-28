@@ -33,8 +33,8 @@ Turn a cover image and your songs into one full-album video for YouTube. Everyth
 | Browser | Support |
 | --- | --- |
 | Chrome or Edge on a computer | Recommended |
-| Chrome on Android | Expected to work, not yet tested on a phone |
-| Safari on iOS 26 or later | Expected to work, not yet tested on a phone |
+| Chrome on Android | Works on Android 17 with the latest Chrome |
+| Safari on iOS 26 or later | Expected to work, not yet tested on a iPhone |
 | Older Safari | Not expected to work |
 
 The video uses H.264 and AAC where the browser offers them, and falls back to other codecs (VP9 or Opus) where it does not.
