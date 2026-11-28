@@ -30,15 +30,6 @@ Turn a cover image and your songs into one full-album video for YouTube. Everyth
 
 The whole site is a single HTML file with no build step and no packages to install. Download `index.html` and open it in your browser.
 
-## Publish with GitHub Pages
-
-1. Add `index.html` and this `README.md` to the root of your repository.
-2. Open the repository's **Settings**, then **Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**.
-4. Select the `main` branch and the `/ (root)` folder, then save.
-
-GitHub shows your site's address on the same page once it is live.
-
 ## Browser support
 
 1video1album needs the WebCodecs video and audio encoders.
